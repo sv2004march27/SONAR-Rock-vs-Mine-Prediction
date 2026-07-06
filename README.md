@@ -384,21 +384,7 @@ Through this project, the following concepts were applied:
 
 ---
 
-# 👨‍💻 Author
 
-**Shivam Verma**
-
-B.Tech Computer Science Engineering
-
-Specialization in Data Science & Artificial Intelligence
-
-SRM University Delhi-NCR, Sonepat
-
-GitHub:
-https://github.com/yourusername
-
-LinkedIn:
-https://linkedin.com/in/yourprofile
 
 ---
 
