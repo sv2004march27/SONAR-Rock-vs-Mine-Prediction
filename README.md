@@ -292,26 +292,6 @@ The object is a Mine
 
 ---
 
-# 📷 Project Screenshots
-
-You can add screenshots here.
-
-Example
-
-```
-images/
-
-dataset.png
-
-heatmap.png
-
-histogram.png
-
-confusion_matrix.png
-
-prediction.png
-```
-
 ---
 
 # 🚀 Future Improvements
